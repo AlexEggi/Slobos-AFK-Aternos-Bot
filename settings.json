@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "Kraftstoff.aternos.me:47256",
+    "port": 47256,
     "version": "",
     "try-creative": false
   },
